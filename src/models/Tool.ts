@@ -10,6 +10,7 @@ export enum ToolRoute {
   Punycode = 'punycode',
   QuotedPrintable = 'quotedPrintable',
   JsonFormatter = 'jsonFormatter',
+  JsonDiff = 'jsonDiff',
   Slugs = 'slug',
   UUID = 'uuid',
   Jwt = 'jwt',
@@ -185,6 +186,21 @@ export function getTools(): Tool[] {
         <p><b>Validation</b> - Invalid input is reported with the line and column of the first syntax error. Nothing is uploaded or sent anywhere.</p>
       `,
       route: ToolRoute.JsonFormatter,
+      category: ToolCategory.Data,
+    },
+    {
+      name: 'JSON Diff / Compare',
+      sub: 'Compare two JSON documents structurally with path-aware changes and optional array-order matching.',
+      description: `
+        <p><b>JSON Diff</b> compares two JSON documents structurally instead of line by line, so formatting and object key order never show up as changes.</p><br/>
+
+        <p><b>Path-aware results</b> - Every added, removed and changed value is listed with a path such as <code>$.user.name</code> or <code>$.items[0]</code>, together with its before and after values.</p><br/>
+
+        <p><b>Ignore array order</b> - Enable this option to match array items as an unordered collection, so reordering alone is not reported. Duplicate values are matched one at a time.</p><br/>
+
+        <p><b>Local and private</b> - Both documents are compared on your machine; nothing is uploaded.</p>
+      `,
+      route: ToolRoute.JsonDiff,
       category: ToolCategory.Data,
     },
     {

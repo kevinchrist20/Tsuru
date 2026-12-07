@@ -61,6 +61,13 @@ export const toolIcons: Record<ToolRoute, string[]> = {
     'M9 13h6',
     'M9 17h4',
   ],
+  [ToolRoute.JsonDiff]: [
+    'M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7z',
+    'M15 2v5h5',
+    'M9 12h6',
+    'M12 9v6',
+    'M9 18h6',
+  ],
   [ToolRoute.Slugs]: [
     'm9 15 6-6',
     'M11 5l2-2a4 4 0 0 1 5.66 5.66l-2 2',
