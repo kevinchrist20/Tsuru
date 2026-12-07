@@ -12,12 +12,12 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 
 ## Features
 
-- **13 ready-to-use tools** across Encoders & Decoders, Generators and Cryptography & Security.
+- **14 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters and Cryptography & Security.
 - **Easy to Use**: Every tool follows the same layout — encode/decode tabs, live output, copy/clear.
 - **Desktop Application**: Tsuru is a desktop app, providing offline access and convenience for developers.
 - **Typed IPC**: Tauri commands are exposed through auto-generated TypeScript bindings, and structured payloads are exported
   with [ts-rs](https://github.com/Aleph-Alpha/ts-rs).
-- **Tested**: 90+ Rust unit tests for the codecs, plus a Vitest suite for the shared UI logic.
+- **Tested**: 100+ Rust unit tests for the codecs and JSON tools, plus a Vitest suite for the shared UI logic.
 - **Auto-updates**: updates are signature-verified and offered through a consent dialog —
   download when you choose, then confirm to restart and upgrade.
 
@@ -45,6 +45,12 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 | Slugs | SEO-friendly URL slugs with accent transliteration (`deunicode`). |
 | UUID | Version 4 UUIDs, one at a time or in batches of 1 / 5 / 10. |
 
+### Data & Converters
+
+| Tool | Description |
+| --- | --- |
+| JSON Formatter / Validator / Minifier | Pretty-print with 2- or 4-space indentation, report syntax errors with line/column, and minify — preserving key order and numeric precision. |
+
 ### Cryptography & Security
 
 | Tool | Description |
@@ -59,8 +65,9 @@ The roadmap below covers the tools we intend to add next, inspired by
 
 ### Data & converters
 
-- **JSON Formatter / Validator / Minifier** — beautify and validate JSON with syntax error reporting.
 - **JSON Crack–style visualizer** — explore JSON as an interactive graph, expand/collapse nodes and search.
+- **JSON Diff / Compare** — path-aware structural diff of two JSON documents that ignores key order and
+  formatting, highlights added/removed/changed values, and can treat arrays as order-insensitive.
 - **Yaml Crack–style visualizer** — the same graph explorer experience for YAML, plus YAML ↔ JSON conversion.
 - **JSON → Dart model generator** — quicktype-style class generation from JSON samples for Flutter projects
   (with more targets like TypeScript/Kotlin to follow).
@@ -92,6 +99,9 @@ The roadmap below covers the tools we intend to add next, inspired by
 - **Unix Timestamp Converter** — epoch ↔ human-readable dates in local time and UTC.
 - **Cron Expression Parser** — human-readable explanations for cron schedules.
 - **Color Converter** — HEX ↔ RGB ↔ HSL with a picker.
+- **Image Color Picker** — load a local image and click any pixel to sample its HEX/RGB/HSL code,
+  extract the image's dominant palette with one-click copy, or pick a color directly without an
+  image (imagecolorpicker.com-style).
 - **QR Code Generator** — offline QR codes for text, URLs and Wi-Fi credentials.
 - **ASCII / Unicode Table** — quick character reference with search.
 

@@ -80,6 +80,14 @@ export type TauriCommands = {
         returns: JwtParts,
         args: { token: string }
     },
+    format_json: {
+        returns: string,
+        args: { input: string, indent: number }
+    },
+    minify_json: {
+        returns: string,
+        args: { input: string }
+    },
     generate_uuid: {
         returns: string,
         args: undefined

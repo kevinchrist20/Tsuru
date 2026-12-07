@@ -17,8 +17,15 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 - [x] **Unicode Escape/Unescape** — `\uXXXX` incl. surrogate pairs, `\xXX`, short escapes
 - [x] **Punycode / IDN Converter** — Unicode domains ↔ `xn--`, label by label
 - [x] **Quoted-Printable Encoder/Decoder** — RFC 2045 with 76-character soft breaks
-- [ ] **JSON Formatter / Validator / Minifier** — beautify, validate and minify with error reporting
+
+## Data & Converters
+
+- [x] **JSON Formatter / Validator / Minifier** — beautify with 2- or 4-space indentation,
+      validate with line/column errors, and minify; key order and numeric precision are preserved
 - [ ] **JSON Crack–style visualizer** — interactive graph explorer (https://jsoncrack.com)
+- [ ] **JSON Diff / Compare** — structural, path-aware diff of two JSON documents that ignores
+      key order and formatting; highlights added, removed and changed values, with optional
+      array-order-insensitive matching
 - [ ] **Yaml Crack–style YAML explorer** — graph explorer + YAML ↔ JSON
 - [ ] **JSON → Dart model generator** — quicktype-style class generation (https://quicktype.io/dart),
       with TypeScript/Kotlin targets to follow
@@ -56,5 +63,8 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 - [ ] **Unix Timestamp Converter** — epoch ↔ dates in local time and UTC
 - [ ] **Cron Expression Parser** — human-readable schedule explanations
 - [ ] **Color Converter** — HEX ↔ RGB ↔ HSL with a picker
+- [ ] **Image Color Picker** — imagecolorpicker.com-style: load a local image, click any pixel to
+      sample its HEX/RGB/HSL code, and auto-extract the image's dominant color palette with
+      one-click copy; also supports picking a color directly without an image
 - [ ] **QR Code Generator** — offline codes for text, URLs and Wi-Fi credentials
 - [ ] **ASCII / Unicode Table** — quick character reference with search
