@@ -1,7 +1,7 @@
 mod commands;
 mod services;
 
-use commands::{encoders, generators, security};
+use commands::{encoders, generators, json, security};
 use tauri::Manager;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -50,6 +50,8 @@ pub fn run() {
             encoders::decode_punycode,
             encoders::encode_quoted_printable,
             encoders::decode_quoted_printable,
+            json::format_json,
+            json::minify_json,
             generators::generate_uuid,
             generators::generate_uuids,
             generators::generate_slug,

@@ -9,6 +9,7 @@ export enum ToolRoute {
   Unicode = 'unicode',
   Punycode = 'punycode',
   QuotedPrintable = 'quotedPrintable',
+  JsonFormatter = 'jsonFormatter',
   Slugs = 'slug',
   UUID = 'uuid',
   Jwt = 'jwt',
@@ -17,7 +18,7 @@ export enum ToolRoute {
 export enum ToolCategory {
   EncodeDecode = 'Encoders & Decoders',
   Generators = 'Generators',
-  Converters = 'Converters',
+  Data = 'Data & Converters',
   Cryptography = 'Cryptography & Security',
 }
 
@@ -170,6 +171,21 @@ export function getTools(): Tool[] {
       `,
       route: ToolRoute.QuotedPrintable,
       category: ToolCategory.EncodeDecode,
+    },
+    {
+      name: 'JSON Formatter / Validator / Minifier',
+      sub: 'Beautify, validate and minify JSON with precise error locations.',
+      description: `
+        <p><b>JSON</b> is a lightweight data-interchange format. This tool formats, validates and minifies JSON entirely on your machine.</p><br/>
+
+        <p><b>Format</b> - Parses the input and pretty-prints it with 2- or 4-space indentation. Object key order and large numeric values are preserved exactly.</p><br/>
+
+        <p><b>Minify</b> - Removes insignificant whitespace so the document fits on a single line, ready for embedding or transport.</p><br/>
+
+        <p><b>Validation</b> - Invalid input is reported with the line and column of the first syntax error. Nothing is uploaded or sent anywhere.</p>
+      `,
+      route: ToolRoute.JsonFormatter,
+      category: ToolCategory.Data,
     },
     {
       name: 'Slugs',

@@ -12,7 +12,7 @@ const router = useRouter()
 const categoryOrder: ToolCategory[] = [
   ToolCategory.EncodeDecode,
   ToolCategory.Generators,
-  ToolCategory.Converters,
+  ToolCategory.Data,
   ToolCategory.Cryptography,
 ]
 

@@ -7,14 +7,14 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-07
+
 ### Added
 
-- **Auto-update support** with a consent-based flow: the app checks GitHub releases in
-  the background, and when an update is found a dialog in the bottom-left corner offers
-  the download. After the download finishes (with progress), the user confirms to
-  restart and upgrade immediately. Updates are signature-verified with a minisign
-  public key, and macOS/Windows/Linux artifacts are uploaded to releases as
-  `latest.json` + signed bundles via the Release workflow.
+- **JSON Formatter / Validator / Minifier** under a new **Data & Converters** category:
+  pretty-print with 2- or 4-space indentation, minify, and report syntax errors with
+  line/column locations. Object key order and large numeric literals are preserved via
+  `serde_json`'s `preserve_order` and `arbitrary_precision` features.
 
 ## [0.0.1] - 2026-11-25
 

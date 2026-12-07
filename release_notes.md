@@ -1,21 +1,21 @@
-# Tsuru 0.0.1
+# Tsuru 0.1.0
 
 ## Highlights
 
-- First public release of Tsuru, an offline-first developer toolbox built with Tauri 2
-  and Vue 3.
-- Ten encoders and decoders ship out of the box: Base64 (with URL-safe alphabet, padding
-  and line-wrapping options), Base64 Image with drag & drop and live preview, URL, HTML
-  entities, Hex, Binary, Base32, Unicode escapes, Punycode/IDN and Quoted-Printable.
-- Two generators: SEO-friendly Slugs with accent transliteration and batch UUID v4
-  generation (1, 5 or 10 at a time).
-- A JWT Decoder that pretty-prints the header and payload of any token, with a clear
-  warning that signatures are never verified.
-- One consistent interface across every tool: encode/decode tabs, debounced live output,
-  character counts, inline error messages, copy/clear actions and an info modal with
-  usage notes.
-- Fully offline: no network calls, no accounts, no telemetry. Everything runs locally on
-  your machine.
+- **New: JSON Formatter / Validator / Minifier** — paste JSON to pretty-print it with 2- or
+  4-space indentation, minify it to a single line, or validate it with exact line/column
+  error locations. Object key order and large numeric literals are preserved exactly.
+- **New Data & Converters category** — the JSON tooling now has its own dashboard section,
+  separate from encoders, generators and security tools.
+- **Consent-based auto-updates** — Tsuru checks GitHub releases in the background. When an
+  update is available, a dialog in the bottom-left corner lets you choose when to download;
+  after the signed download finishes with progress, you confirm the restart to upgrade.
+  Updates are verified with a minisign public key.
+- **14 tools in one offline toolbox** — the 13 tools from 0.0.1 (Base64, Base64 Image, URL,
+  HTML entities, Hex, Binary, Base32, Unicode escapes, Punycode/IDN, Quoted-Printable,
+  Slugs, UUID and JWT Decoder) plus the new JSON Formatter / Validator / Minifier.
+- **Same local-first foundation** — no accounts and no telemetry. Every tool operation runs
+  on your machine; the only network request is the update check you enable.
 
 ## Platforms
 
@@ -25,8 +25,7 @@
 
 ## Notes
 
-- This is the first release, so expect rough edges. Bug reports and feature requests are
-  very welcome on the issue tracker.
-- The full roadmap lives in `REQUIREMENTS.md` and `docs/encoders-plan.md`; upcoming work
-  includes a JSON formatter/validator, a JSON Crack-style visualizer, YAML support and
-  quicktype-style model generation for Dart.
+- 104 Rust unit tests and 38 frontend tests cover the codecs, JSON tools and shared UI logic.
+- Installing 0.1.0 over 0.0.1 must be done manually; in-app auto-updates take over from
+  0.1.0 onward.
+- The full roadmap lives in `REQUIREMENTS.md`.
