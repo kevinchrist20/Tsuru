@@ -14,6 +14,7 @@ const categoryOrder: ToolCategory[] = [
   ToolCategory.Generators,
   ToolCategory.Data,
   ToolCategory.Cryptography,
+  ToolCategory.Everyday,
 ]
 
 interface ToolGroup {
