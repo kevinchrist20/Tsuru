@@ -23,8 +23,8 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 - [x] **JSON Formatter / Validator / Minifier** — beautify with 2- or 4-space indentation,
       validate with line/column errors, and minify; key order and numeric precision are preserved
 - [ ] **JSON Crack–style visualizer** — interactive graph explorer (https://jsoncrack.com)
-- [ ] **JSON Diff / Compare** — structural, path-aware diff of two JSON documents that ignores
-      key order and formatting; highlights added, removed and changed values, with optional
+- [x] **JSON Diff / Compare** — path-aware structural diff that ignores key order and
+      formatting; reports added, removed and changed values, with optional
       array-order-insensitive matching
 - [ ] **Yaml Crack–style YAML explorer** — graph explorer + YAML ↔ JSON
 - [ ] **JSON → Dart model generator** — quicktype-style class generation (https://quicktype.io/dart),

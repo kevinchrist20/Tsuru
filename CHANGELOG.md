@@ -15,6 +15,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
   pretty-print with 2- or 4-space indentation, minify, and report syntax errors with
   line/column locations. Object key order and large numeric literals are preserved via
   `serde_json`'s `preserve_order` and `arbitrary_precision` features.
+- **JSON Diff / Compare** with path-aware structural changes: ignores formatting and
+  object key order, reports added/removed/changed values with before/after content, and
+  can compare arrays as unordered collections so reordering alone is not a change.
 
 ## [0.0.1] - 2026-11-25
 
