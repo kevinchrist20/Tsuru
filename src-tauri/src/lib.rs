@@ -52,6 +52,7 @@ pub fn run() {
             encoders::decode_quoted_printable,
             json::format_json,
             json::minify_json,
+            json::diff_json,
             generators::generate_uuid,
             generators::generate_uuids,
             generators::generate_slug,

@@ -4,8 +4,11 @@ import Base32View from './Base32View.vue'
 import Base64ImageView from './Base64ImageView.vue'
 import Base64View from './Base64View.vue'
 import BinaryView from './BinaryView.vue'
+import ColorConverterView from './ColorConverterView.vue'
 import HexView from './HexView.vue'
 import HtmlView from './HtmlView.vue'
+import ImageColorPickerView from './ImageColorPickerView.vue'
+import JsonDiffView from './JsonDiffView.vue'
 import JsonView from './JsonView.vue'
 import JwtView from './JwtView.vue'
 import PunycodeView from './PunycodeView.vue'
@@ -33,6 +36,9 @@ export const toolViews: Partial<Record<ToolRoute, Component>> = {
   [ToolRoute.Punycode]: PunycodeView,
   [ToolRoute.QuotedPrintable]: QuotedPrintableView,
   [ToolRoute.JsonFormatter]: JsonView,
+  [ToolRoute.JsonDiff]: JsonDiffView,
+  [ToolRoute.ColorConverter]: ColorConverterView,
+  [ToolRoute.ImageColorPicker]: ImageColorPickerView,
   [ToolRoute.Slugs]: SlugView,
   [ToolRoute.UUID]: UuidView,
   [ToolRoute.Jwt]: JwtView,
