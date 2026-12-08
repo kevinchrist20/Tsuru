@@ -26,10 +26,11 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 - [x] **JSON Diff / Compare** — path-aware structural diff that ignores key order and
       formatting; reports added, removed and changed values, with optional
       array-order-insensitive matching
-- [ ] **Yaml Crack–style YAML explorer** — graph explorer + YAML ↔ JSON
+- [x] **YAML ↔ JSON converter** — resolves anchors and aliases, drops comments on the JSON side
+- [ ] **Yaml Crack–style YAML explorer** — interactive graph explorer for YAML
 - [ ] **JSON → Dart model generator** — quicktype-style class generation (https://quicktype.io/dart),
       with TypeScript/Kotlin targets to follow
-- [ ] **JSON ↔ XML** and **CSV ↔ JSON** conversion
+- [x] **JSON ↔ XML** and **CSV ↔ JSON** conversion
 - [ ] **Query String Parser** and **URL Parser**
 - [ ] **Number Base Converter** — binary, octal, decimal, hex and arbitrary bases
 

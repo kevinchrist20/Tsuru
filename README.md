@@ -12,12 +12,12 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 
 ## Features
 
-- **17 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
+- **20 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
 - **Easy to Use**: Every tool follows a consistent layout — live output, copy/clear and a shared visual language.
 - **Desktop Application**: Tsuru is a desktop app, providing offline access and convenience for developers.
 - **Typed IPC**: Tauri commands are exposed through auto-generated TypeScript bindings, and structured payloads are exported
   with [ts-rs](https://github.com/Aleph-Alpha/ts-rs).
-- **Tested**: 100+ Rust unit tests for the codecs and JSON tools, plus a Vitest suite for the shared UI logic.
+- **Tested**: 150+ Rust unit tests for the codecs, JSON tools and conversions, plus a Vitest suite for the shared UI logic.
 - **Auto-updates**: updates are signature-verified and offered through a consent dialog —
   download when you choose, then confirm to restart and upgrade.
 
@@ -51,6 +51,9 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 | --- | --- |
 | JSON Formatter / Validator / Minifier | Pretty-print with 2- or 4-space indentation, report syntax errors with line/column, and minify — preserving key order and numeric precision. |
 | JSON Diff / Compare | Path-aware structural diff that ignores key order and formatting, lists added/removed/changed values with before/after values, and can compare arrays as unordered collections. |
+| YAML ↔ JSON Converter | Convert YAML to JSON and back; anchors and aliases are resolved and comments are dropped on the JSON side. |
+| JSON ↔ XML Converter | Convert with `@attribute`, `#text` and repeated-element conventions; the root element name is configurable. |
+| CSV ↔ JSON Converter | Header-driven CSV rows ↔ array of objects, with comma, semicolon and tab delimiters; nested JSON values become compact JSON strings. |
 
 ### Cryptography & Security
 
@@ -74,10 +77,9 @@ The roadmap below covers the tools we intend to add next, inspired by
 ### Data & converters
 
 - **JSON Crack–style visualizer** — explore JSON as an interactive graph, expand/collapse nodes and search.
-- **Yaml Crack–style visualizer** — the same graph explorer experience for YAML, plus YAML ↔ JSON conversion.
+- **Yaml Crack–style visualizer** — the same graph explorer experience for YAML.
 - **JSON → Dart model generator** — quicktype-style class generation from JSON samples for Flutter projects
   (with more targets like TypeScript/Kotlin to follow).
-- **JSON ↔ XML** and **CSV ↔ JSON** conversion.
 - **Query String Parser** and **URL Parser** — inspect and edit parts of a URL.
 - **Number Base Converter** — binary, octal, decimal, hex and arbitrary bases.
 

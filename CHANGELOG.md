@@ -7,6 +7,19 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-08
+
+### Added
+
+- **YAML ↔ JSON Converter** in the **Data & Converters** category: parse YAML into
+  formatted JSON (anchors and aliases resolved, comments dropped) and emit YAML from JSON.
+- **JSON ↔ XML Converter** with a predictable mapping: object keys become elements,
+  arrays repeat the element name, attributes use `@name`, text uses `#text`, and the root
+  element name is configurable.
+- **CSV ↔ JSON Converter**: header-driven CSV rows become an array of objects and back,
+  with comma, semicolon and tab delimiters. Nested JSON values are written as compact
+  JSON strings.
+
 ## [0.3.0] - 2026-12-08
 
 ### Added
