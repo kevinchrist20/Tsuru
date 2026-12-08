@@ -10,6 +10,9 @@ export enum ToolRoute {
   Punycode = 'punycode',
   QuotedPrintable = 'quotedPrintable',
   JsonFormatter = 'jsonFormatter',
+  JsonDiff = 'jsonDiff',
+  ColorConverter = 'colorConverter',
+  ImageColorPicker = 'imageColorPicker',
   Slugs = 'slug',
   UUID = 'uuid',
   Jwt = 'jwt',
@@ -20,6 +23,7 @@ export enum ToolCategory {
   Generators = 'Generators',
   Data = 'Data & Converters',
   Cryptography = 'Cryptography & Security',
+  Everyday = 'Everyday Helpers',
 }
 
 export interface Tool {
@@ -188,6 +192,21 @@ export function getTools(): Tool[] {
       category: ToolCategory.Data,
     },
     {
+      name: 'JSON Diff / Compare',
+      sub: 'Compare two JSON documents structurally with path-aware changes and optional array-order matching.',
+      description: `
+        <p><b>JSON Diff</b> compares two JSON documents structurally instead of line by line, so formatting and object key order never show up as changes.</p><br/>
+
+        <p><b>Path-aware results</b> - Every added, removed and changed value is listed with a path such as <code>$.user.name</code> or <code>$.items[0]</code>, together with its before and after values.</p><br/>
+
+        <p><b>Ignore array order</b> - Enable this option to match array items as an unordered collection, so reordering alone is not reported. Duplicate values are matched one at a time.</p><br/>
+
+        <p><b>Local and private</b> - Both documents are compared on your machine; nothing is uploaded.</p>
+      `,
+      route: ToolRoute.JsonDiff,
+      category: ToolCategory.Data,
+    },
+    {
       name: 'Slugs',
       sub: 'Slugs Generator',
       description: 'It slugify words to an SEO-friendly and human-readable URL slug for SEO optimization. A URL slug is the part located at the very end of a URL that refers to a page or post on a website.',
@@ -213,6 +232,32 @@ export function getTools(): Tool[] {
       `,
       route: ToolRoute.Jwt,
       category: ToolCategory.Cryptography,
+    },
+    {
+      name: 'Color Converter',
+      sub: 'Convert HEX, RGB and HSL colors live, with a native color picker.',
+      description: `
+        <p><b>Color Converter</b> translates a color between HEX, RGB and HSL representations.</p><br/>
+
+        <p>Type or paste any supported format, or use the native color picker. Every representation updates as you type, and each code can be copied with one click. Alpha is supported through 4/8-digit HEX, <code>rgba()</code> and <code>hsla()</code>.</p><br/>
+
+        <p><b>Local and private</b> - colors are converted on your machine; nothing is uploaded.</p>
+      `,
+      route: ToolRoute.ColorConverter,
+      category: ToolCategory.Everyday,
+    },
+    {
+      name: 'Image Color Picker',
+      sub: 'Sample colors from a local image, extract its dominant palette, or pick a color directly.',
+      description: `
+        <p><b>Image Color Picker</b> loads a local image and lets you sample the exact color of any pixel.</p><br/>
+
+        <p>Drop a PNG, JPEG, WebP or GIF up to 8 MB. Click anywhere on the image to read its HEX, RGB and HSL values, or choose one of the dominant colors extracted from the image. Every code can be copied with one click.</p><br/>
+
+        <p><b>No image handy?</b> Use the built-in color picker to choose a color directly. Both the image and the picker stay entirely on your machine.</p>
+      `,
+      route: ToolRoute.ImageColorPicker,
+      category: ToolCategory.Everyday,
     },
   ]
 }

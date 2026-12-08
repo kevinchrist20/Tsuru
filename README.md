@@ -12,8 +12,8 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 
 ## Features
 
-- **14 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters and Cryptography & Security.
-- **Easy to Use**: Every tool follows the same layout — encode/decode tabs, live output, copy/clear.
+- **17 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
+- **Easy to Use**: Every tool follows a consistent layout — live output, copy/clear and a shared visual language.
 - **Desktop Application**: Tsuru is a desktop app, providing offline access and convenience for developers.
 - **Typed IPC**: Tauri commands are exposed through auto-generated TypeScript bindings, and structured payloads are exported
   with [ts-rs](https://github.com/Aleph-Alpha/ts-rs).
@@ -50,12 +50,20 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 | Tool | Description |
 | --- | --- |
 | JSON Formatter / Validator / Minifier | Pretty-print with 2- or 4-space indentation, report syntax errors with line/column, and minify — preserving key order and numeric precision. |
+| JSON Diff / Compare | Path-aware structural diff that ignores key order and formatting, lists added/removed/changed values with before/after values, and can compare arrays as unordered collections. |
 
 ### Cryptography & Security
 
 | Tool | Description |
 | --- | --- |
 | JWT Decoder | Decode a token's header and payload with pretty-printed JSON. Decode-only — signatures are never verified. |
+
+### Everyday Helpers
+
+| Tool | Description |
+| --- | --- |
+| Color Converter | HEX ↔ RGB ↔ HSL with live conversion, a native color picker and alpha support. |
+| Image Color Picker | Load a local PNG/JPEG/WebP/GIF (up to 8 MB), click any pixel for its HEX/RGB/HSL code, extract the dominant palette, or pick a color directly. |
 
 ## Planned tools
 
@@ -66,8 +74,6 @@ The roadmap below covers the tools we intend to add next, inspired by
 ### Data & converters
 
 - **JSON Crack–style visualizer** — explore JSON as an interactive graph, expand/collapse nodes and search.
-- **JSON Diff / Compare** — path-aware structural diff of two JSON documents that ignores key order and
-  formatting, highlights added/removed/changed values, and can treat arrays as order-insensitive.
 - **Yaml Crack–style visualizer** — the same graph explorer experience for YAML, plus YAML ↔ JSON conversion.
 - **JSON → Dart model generator** — quicktype-style class generation from JSON samples for Flutter projects
   (with more targets like TypeScript/Kotlin to follow).
@@ -98,10 +104,6 @@ The roadmap below covers the tools we intend to add next, inspired by
 
 - **Unix Timestamp Converter** — epoch ↔ human-readable dates in local time and UTC.
 - **Cron Expression Parser** — human-readable explanations for cron schedules.
-- **Color Converter** — HEX ↔ RGB ↔ HSL with a picker.
-- **Image Color Picker** — load a local image and click any pixel to sample its HEX/RGB/HSL code,
-  extract the image's dominant palette with one-click copy, or pick a color directly without an
-  image (imagecolorpicker.com-style).
 - **QR Code Generator** — offline QR codes for text, URLs and Wi-Fi credentials.
 - **ASCII / Unicode Table** — quick character reference with search.
 
