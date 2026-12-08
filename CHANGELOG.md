@@ -7,7 +7,18 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
-## [0.1.0] - 2026-12-07
+## [0.3.0] - 2026-12-08
+
+### Added
+
+- **JSON Diff / Compare** with path-aware structural changes: ignores formatting and
+  object key order, reports added/removed/changed values with before/after content, and
+  can compare arrays as unordered collections so reordering alone is not a change.
+- **Everyday Helpers** category with a **Color Converter** (HEX ↔ RGB ↔ HSL, alpha,
+  native picker) and an **Image Color Picker** (local image sampling, median-cut
+  dominant palette, direct picker and one-click code copy).
+
+## [0.2.0] - 2026-12-07
 
 ### Added
 
@@ -15,12 +26,17 @@ project adheres to [Semantic Versioning](https://semver.org/).
   pretty-print with 2- or 4-space indentation, minify, and report syntax errors with
   line/column locations. Object key order and large numeric literals are preserved via
   `serde_json`'s `preserve_order` and `arbitrary_precision` features.
-- **JSON Diff / Compare** with path-aware structural changes: ignores formatting and
-  object key order, reports added/removed/changed values with before/after content, and
-  can compare arrays as unordered collections so reordering alone is not a change.
-- **Everyday Helpers** category with a **Color Converter** (HEX ↔ RGB ↔ HSL, alpha,
-  native picker) and an **Image Color Picker** (local image sampling, median-cut
-  dominant palette, direct picker and one-click code copy).
+
+## [0.0.2] - 2026-11-25
+
+### Added
+
+- **Auto-update support** with a consent-based flow: the app checks GitHub releases in
+  the background, and when an update is found a dialog in the bottom-left corner offers
+  the download. After the download finishes (with progress), the user confirms to
+  restart and upgrade immediately. Updates are signature-verified with a minisign
+  public key, and macOS/Windows/Linux artifacts are uploaded to releases as
+  `latest.json` + signed bundles via the Release workflow.
 
 ## [0.0.1] - 2026-11-25
 
