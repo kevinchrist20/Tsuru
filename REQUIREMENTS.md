@@ -62,8 +62,8 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 
 - [ ] **Unix Timestamp Converter** — epoch ↔ dates in local time and UTC
 - [ ] **Cron Expression Parser** — human-readable schedule explanations
-- [ ] **Color Converter** — HEX ↔ RGB ↔ HSL with a picker
-- [ ] **Image Color Picker** — imagecolorpicker.com-style: load a local image, click any pixel to
+- [x] **Color Converter** — HEX ↔ RGB ↔ HSL with a live picker and alpha support
+- [x] **Image Color Picker** — imagecolorpicker.com-style: load a local image, click any pixel to
       sample its HEX/RGB/HSL code, and auto-extract the image's dominant color palette with
       one-click copy; also supports picking a color directly without an image
 - [ ] **QR Code Generator** — offline codes for text, URLs and Wi-Fi credentials

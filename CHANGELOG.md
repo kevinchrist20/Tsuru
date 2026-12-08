@@ -18,6 +18,9 @@ project adheres to [Semantic Versioning](https://semver.org/).
 - **JSON Diff / Compare** with path-aware structural changes: ignores formatting and
   object key order, reports added/removed/changed values with before/after content, and
   can compare arrays as unordered collections so reordering alone is not a change.
+- **Everyday Helpers** category with a **Color Converter** (HEX ↔ RGB ↔ HSL, alpha,
+  native picker) and an **Image Color Picker** (local image sampling, median-cut
+  dominant palette, direct picker and one-click code copy).
 
 ## [0.0.1] - 2026-11-25
 

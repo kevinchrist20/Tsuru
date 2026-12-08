@@ -12,7 +12,7 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 
 ## Features
 
-- **15 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters and Cryptography & Security.
+- **17 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
 - **Easy to Use**: Every tool follows a consistent layout — live output, copy/clear and a shared visual language.
 - **Desktop Application**: Tsuru is a desktop app, providing offline access and convenience for developers.
 - **Typed IPC**: Tauri commands are exposed through auto-generated TypeScript bindings, and structured payloads are exported
@@ -58,6 +58,13 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 | --- | --- |
 | JWT Decoder | Decode a token's header and payload with pretty-printed JSON. Decode-only — signatures are never verified. |
 
+### Everyday Helpers
+
+| Tool | Description |
+| --- | --- |
+| Color Converter | HEX ↔ RGB ↔ HSL with live conversion, a native color picker and alpha support. |
+| Image Color Picker | Load a local PNG/JPEG/WebP/GIF (up to 8 MB), click any pixel for its HEX/RGB/HSL code, extract the dominant palette, or pick a color directly. |
+
 ## Planned tools
 
 The roadmap below covers the tools we intend to add next, inspired by
@@ -97,10 +104,6 @@ The roadmap below covers the tools we intend to add next, inspired by
 
 - **Unix Timestamp Converter** — epoch ↔ human-readable dates in local time and UTC.
 - **Cron Expression Parser** — human-readable explanations for cron schedules.
-- **Color Converter** — HEX ↔ RGB ↔ HSL with a picker.
-- **Image Color Picker** — load a local image and click any pixel to sample its HEX/RGB/HSL code,
-  extract the image's dominant palette with one-click copy, or pick a color directly without an
-  image (imagecolorpicker.com-style).
 - **QR Code Generator** — offline QR codes for text, URLs and Wi-Fi credentials.
 - **ASCII / Unicode Table** — quick character reference with search.
 
