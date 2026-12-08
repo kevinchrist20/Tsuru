@@ -80,6 +80,24 @@ export const toolIcons: Record<ToolRoute, string[]> = {
     'M3 21v-3l9-9',
     'm15 6 3.4-3.4a2.1 2.1 0 1 1 3 3L18 9l.4.4a2.1 2.1 0 1 1-3 3l-3.8-3.8a2.1 2.1 0 1 1 3-3l.4.4z',
   ],
+  [ToolRoute.YamlConverter]: [
+    'M4 6h16',
+    'M4 12h10',
+    'M4 18h7',
+    'm17 14 3 3-3 3',
+    'M20 17h-6',
+  ],
+  [ToolRoute.XmlConverter]: [
+    'm8 8-4 4 4 4',
+    'm16 8 4 4-4 4',
+    'M14 4l-4 16',
+  ],
+  [ToolRoute.CsvConverter]: [
+    'M4 4h16v16H4z',
+    'M4 10h16',
+    'M4 15h16',
+    'M10 4v16',
+  ],
   [ToolRoute.Slugs]: [
     'm9 15 6-6',
     'M11 5l2-2a4 4 0 0 1 5.66 5.66l-2 2',

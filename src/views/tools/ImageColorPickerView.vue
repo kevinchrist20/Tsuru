@@ -132,10 +132,10 @@ function loadImage(dataUrl: string, id: number) {
     palette.value = extractPalette(pixels, PALETTE_SIZE)
     selected.value = palette.value[0]
       ? createParsedColor({
-        r: palette.value[0].r,
-        g: palette.value[0].g,
-        b: palette.value[0].b,
-      })
+          r: palette.value[0].r,
+          g: palette.value[0].g,
+          b: palette.value[0].b,
+        })
       : DEFAULT_COLOR
     selectedPoint.value = null
     hasImage.value = true
@@ -290,9 +290,11 @@ function reset() {
 
         <label class="flex items-center gap-small caption text-medium-grey">
           Pick manually
-          <input type="color" :value="pickerValue"
+          <input
+            type="color" :value="pickerValue"
             class="h-8 w-10 cursor-pointer rounded border border-hairline bg-dark-deep p-0.5"
-            aria-label="Pick a color manually" @input="onPickerInput">
+            aria-label="Pick a color manually" @input="onPickerInput"
+          >
         </label>
       </div>
 
@@ -312,16 +314,20 @@ function reset() {
     </div>
 
     <div class="mt-default">
-      <label for="image-color-picker-file"
+      <label
+        for="image-color-picker-file"
         class="flex cursor-pointer flex-col items-center justify-center gap-small rounded-lg border border-dashed p-large text-center outline-none transition-colors duration-200 has-[:focus-visible]:border-telegram-blue/60"
         :class="dragActive
           ? 'border-telegram-blue/60 bg-telegram-blue/5'
           : 'border-medium-grey/30 bg-dark-background/50 hover:border-telegram-blue/40 hover:bg-white/[0.03]'"
         @dragenter.prevent="dragActive = true" @dragover.prevent="dragActive = true" @dragleave="dragActive = false"
-        @drop.prevent="onDrop">
+        @drop.prevent="onDrop"
+      >
         <span class="icon-tile h-11 w-11" aria-hidden="true">
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <svg
+            xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+          >
             <rect x="3" y="3" width="18" height="18" rx="2" />
             <circle cx="8.5" cy="8.5" r="1.5" />
             <path d="m21 15-5-5L5 21" />
@@ -335,8 +341,10 @@ function reset() {
           PNG, JPEG, WebP or GIF · up to 8 MB
         </span>
 
-        <input id="image-color-picker-file" ref="fileInput" type="file" class="sr-only" :accept="IMAGE_ACCEPT"
-          @change="onFileChange">
+        <input
+          id="image-color-picker-file" ref="fileInput" type="file" class="sr-only" :accept="IMAGE_ACCEPT"
+          @change="onFileChange"
+        >
       </label>
 
       <div v-if="fileName" class="mt-small flex flex-wrap items-center gap-small">
@@ -351,8 +359,10 @@ function reset() {
     </div>
 
     <div v-if="error" class="alert-danger mt-default" role="alert">
-      <svg xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none"
-        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <svg
+        xmlns="http://www.w3.org/2000/svg" class="mt-0.5 h-4 w-4 shrink-0" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+      >
         <path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
         <path d="M12 9v4" />
         <path d="M12 17h.01" />
@@ -360,23 +370,29 @@ function reset() {
       <span>{{ error }}</span>
     </div>
 
-    <div v-if="!hasImage && !loading"
-      class="mt-default rounded-md border border-dashed border-medium-grey/30 bg-dark-background/50 p-large text-center body2 text-medium-grey">
+    <div
+      v-if="!hasImage && !loading"
+      class="mt-default rounded-md border border-dashed border-medium-grey/30 bg-dark-background/50 p-large text-center body2 text-medium-grey"
+    >
       Load an image to sample its colors, or use the color picker above.
     </div>
 
     <div v-show="hasImage" class="mt-default">
       <div class="relative inline-block max-w-full">
-        <canvas ref="canvasEl" class="block h-auto max-w-full cursor-crosshair rounded-lg border border-hairline"
-          @click="onCanvasClick" />
+        <canvas
+          ref="canvasEl" class="block h-auto max-w-full cursor-crosshair rounded-lg border border-hairline"
+          @click="onCanvasClick"
+        />
 
-        <span v-if="selectedPoint"
+        <span
+          v-if="selectedPoint"
           class="pointer-events-none absolute h-4 w-4 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-white shadow-[0_0_0_1px_rgba(0,0,0,0.65)]"
           :style="{
             left: `${(selectedPoint.x / canvasWidth) * 100}%`,
             top: `${(selectedPoint.y / canvasHeight) * 100}%`,
             backgroundColor: selected?.hex ?? 'transparent',
-          }" />
+          }"
+        />
       </div>
     </div>
 
@@ -391,12 +407,15 @@ function reset() {
       </div>
 
       <div class="grid grid-cols-4 gap-small sm:grid-cols-8">
-        <button v-for="(swatch, index) in palette" :key="`${index}-${swatch.hex}`" type="button"
+        <button
+          v-for="(swatch, index) in palette" :key="`${index}-${swatch.hex}`" type="button"
           class="group flex flex-col items-center gap-1" :title="swatch.hex" :aria-label="`Pick ${swatch.hex}`"
-          @click="selectSwatch(swatch)">
+          @click="selectSwatch(swatch)"
+        >
           <span
             class="block h-10 w-full rounded-md border border-hairline transition-transform duration-200 group-hover:scale-105"
-            :style="{ backgroundColor: swatch.hex }" />
+            :style="{ backgroundColor: swatch.hex }"
+          />
           <span class="caption font-mono text-medium-grey group-hover:text-text-color">
             {{ swatch.hex }}
           </span>

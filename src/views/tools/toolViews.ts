@@ -5,6 +5,7 @@ import Base64ImageView from './Base64ImageView.vue'
 import Base64View from './Base64View.vue'
 import BinaryView from './BinaryView.vue'
 import ColorConverterView from './ColorConverterView.vue'
+import CsvConverterView from './CsvConverterView.vue'
 import HexView from './HexView.vue'
 import HtmlView from './HtmlView.vue'
 import ImageColorPickerView from './ImageColorPickerView.vue'
@@ -17,6 +18,8 @@ import SlugView from './SlugView.vue'
 import UnicodeView from './UnicodeView.vue'
 import UrlView from './UrlView.vue'
 import UuidView from './UuidView.vue'
+import XmlConverterView from './XmlConverterView.vue'
+import YamlConverterView from './YamlConverterView.vue'
 
 /**
  * Registry of implemented tool views.
@@ -39,6 +42,9 @@ export const toolViews: Partial<Record<ToolRoute, Component>> = {
   [ToolRoute.JsonDiff]: JsonDiffView,
   [ToolRoute.ColorConverter]: ColorConverterView,
   [ToolRoute.ImageColorPicker]: ImageColorPickerView,
+  [ToolRoute.YamlConverter]: YamlConverterView,
+  [ToolRoute.XmlConverter]: XmlConverterView,
+  [ToolRoute.CsvConverter]: CsvConverterView,
   [ToolRoute.Slugs]: SlugView,
   [ToolRoute.UUID]: UuidView,
   [ToolRoute.Jwt]: JwtView,
