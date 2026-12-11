@@ -1,7 +1,7 @@
 mod commands;
 mod services;
 
-use commands::{conversions, encoders, generators, json, security};
+use commands::{conversions, crypto, encoders, generators, json, security};
 use tauri::Manager;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -11,6 +11,7 @@ pub fn run() {
         .plugin(tauri_plugin_opener::init())
         .plugin(tauri_plugin_updater::Builder::new().build())
         .plugin(tauri_plugin_process::init())
+        .plugin(tauri_plugin_dialog::init())
         .setup(|app| {
             let window = app.get_webview_window("main").unwrap();
             #[cfg(target_os = "macos")]
@@ -59,6 +60,12 @@ pub fn run() {
             conversions::xml_to_json,
             conversions::csv_to_json,
             conversions::json_to_csv,
+            crypto::hash_text,
+            crypto::hash_file,
+            crypto::hmac_text,
+            crypto::hmac_file,
+            crypto::generate_password,
+            crypto::pick_file,
             generators::generate_uuid,
             generators::generate_uuids,
             generators::generate_slug,
