@@ -1,3 +1,4 @@
+pub mod conversions;
 pub mod encoders;
 pub mod generators;
 pub mod json;

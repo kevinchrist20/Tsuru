@@ -76,6 +76,30 @@ export type TauriCommands = {
         returns: string,
         args: { input: string }
     },
+    yaml_to_json: {
+        returns: string,
+        args: { input: string }
+    },
+    json_to_yaml: {
+        returns: string,
+        args: { input: string }
+    },
+    json_to_xml: {
+        returns: string,
+        args: { input: string, root: string }
+    },
+    xml_to_json: {
+        returns: string,
+        args: { input: string }
+    },
+    csv_to_json: {
+        returns: string,
+        args: { input: string, delimiter: string }
+    },
+    json_to_csv: {
+        returns: string,
+        args: { input: string, delimiter: string }
+    },
     decode_jwt: {
         returns: JwtParts,
         args: { token: string }

@@ -1,18 +1,20 @@
-# Tsuru 0.3.0
+# Tsuru 0.4.0
 
 ## Highlights
 
-- **New: JSON Diff / Compare** — compare two JSON documents structurally, with paths such
-  as `$.user.name` and `$.items[0]`. Formatting and object key order are ignored,
-  added/removed/changed values show before and after content, and an optional toggle
-  compares arrays as unordered collections.
-- **New: Color Converter and Image Color Picker** — convert between HEX, RGB and HSL with
-  a native picker and alpha support, or load a local image, click any pixel to sample its
-  color, and extract a dominant palette. The built-in picker also works without an image.
-- **New Everyday Helpers category** — the color tools now have their own dashboard section.
-- **17 tools in one offline toolbox** — the 13 tools from 0.0.1, the JSON Formatter /
-  Validator / Minifier from 0.2.0, plus JSON Diff / Compare, Color Converter and Image
-  Color Picker.
+- **New: YAML ↔ JSON Converter** — paste YAML to get formatted JSON, or turn JSON into
+  YAML. Anchors and aliases are resolved, comments are dropped on the JSON side, and
+  quoted strings that look like booleans or numbers keep their type.
+- **New: JSON ↔ XML Converter** — convert with a predictable mapping: object keys become
+  elements, arrays repeat the element name, attributes use `@name`, text uses `#text`,
+  and the root element name is configurable.
+- **New: CSV ↔ JSON Converter** — turn header-driven CSV rows into an array of JSON
+  objects, or write an array of objects back to CSV. Comma, semicolon and tab delimiters
+  are supported, and nested JSON values are written as compact JSON strings.
+- **All conversions live in Data & Converters** — YAML, XML and CSV sit alongside the JSON
+  formatter and diff.
+- **20 tools in one offline toolbox** — the 13 tools from 0.0.1, the JSON Formatter from
+  0.2.0, JSON Diff and the two color tools from 0.3.0, plus the three new converters.
 - **Consent-based auto-updates** — updates stay signature-verified and are offered through
   the bottom-left dialog; download when you choose, then confirm the restart to upgrade.
 - **Same local-first foundation** — no accounts and no telemetry. Every tool operation runs
@@ -26,7 +28,8 @@
 
 ## Notes
 
-- 122 Rust unit tests and 61 frontend tests cover the codecs, JSON tools, color utilities and shared UI logic.
-- Installs from 0.0.2 onward can update in-app; 0.0.1 must download 0.3.0 manually.
-- Next up: YAML ↔ JSON, JSON ↔ XML and CSV ↔ JSON conversions.
+- 160 Rust unit tests and 61 frontend tests cover the codecs, JSON tools, color utilities, converters and shared UI logic.
+- Installs from 0.0.2 onward can update in-app; 0.0.1 must download 0.4.0 manually.
+- XML has no native types or arrays: text values come back as strings and repeated
+  elements become JSON arrays.
 - The full roadmap lives in `REQUIREMENTS.md`.

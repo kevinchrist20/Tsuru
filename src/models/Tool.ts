@@ -13,6 +13,9 @@ export enum ToolRoute {
   JsonDiff = 'jsonDiff',
   ColorConverter = 'colorConverter',
   ImageColorPicker = 'imageColorPicker',
+  YamlConverter = 'yamlConverter',
+  XmlConverter = 'xmlConverter',
+  CsvConverter = 'csvConverter',
   Slugs = 'slug',
   UUID = 'uuid',
   Jwt = 'jwt',
@@ -204,6 +207,45 @@ export function getTools(): Tool[] {
         <p><b>Local and private</b> - Both documents are compared on your machine; nothing is uploaded.</p>
       `,
       route: ToolRoute.JsonDiff,
+      category: ToolCategory.Data,
+    },
+    {
+      name: 'YAML ↔ JSON Converter',
+      sub: 'Convert YAML to JSON and back, with anchors, aliases and comments resolved.',
+      description: `
+        <p><b>YAML ↔ JSON</b> converts between the two data formats.</p><br/>
+
+        <p><b>YAML → JSON</b> parses YAML, resolves anchors and aliases, and drops comments before printing formatted JSON. <b>JSON → YAML</b> emits a fresh YAML document with the same data.</p><br/>
+
+        <p><b>Local and private</b> - conversions run on your machine; nothing is uploaded.</p>
+      `,
+      route: ToolRoute.YamlConverter,
+      category: ToolCategory.Data,
+    },
+    {
+      name: 'JSON ↔ XML Converter',
+      sub: 'Convert JSON to XML and back with attributes, text and repeated elements mapped predictably.',
+      description: `
+        <p><b>JSON ↔ XML</b> converts between JSON and XML using a predictable mapping.</p><br/>
+
+        <p>Object keys become elements, arrays repeat the element name, attributes use the <code>@name</code> prefix and text content uses <code>#text</code>. The root element name is configurable for JSON → XML output.</p><br/>
+
+        <p>XML has no native types or arrays: text values come back as strings and repeated elements become JSON arrays.</p>
+      `,
+      route: ToolRoute.XmlConverter,
+      category: ToolCategory.Data,
+    },
+    {
+      name: 'CSV ↔ JSON Converter',
+      sub: 'Convert CSV rows to JSON objects and JSON arrays back to CSV.',
+      description: `
+        <p><b>CSV ↔ JSON</b> converts tabular data in both directions.</p><br/>
+
+        <p><b>CSV → JSON</b> uses the first row as headers and produces an array of objects. <b>JSON → CSV</b> accepts an array of objects (or primitive values); nested objects and arrays are written as compact JSON strings. Comma, semicolon and tab delimiters are supported.</p><br/>
+
+        <p><b>Local and private</b> - conversions run on your machine; nothing is uploaded.</p>
+      `,
+      route: ToolRoute.CsvConverter,
       category: ToolCategory.Data,
     },
     {

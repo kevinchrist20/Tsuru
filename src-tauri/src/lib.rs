@@ -1,7 +1,7 @@
 mod commands;
 mod services;
 
-use commands::{encoders, generators, json, security};
+use commands::{conversions, encoders, generators, json, security};
 use tauri::Manager;
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
@@ -53,6 +53,12 @@ pub fn run() {
             json::format_json,
             json::minify_json,
             json::diff_json,
+            conversions::yaml_to_json,
+            conversions::json_to_yaml,
+            conversions::json_to_xml,
+            conversions::xml_to_json,
+            conversions::csv_to_json,
+            conversions::json_to_csv,
             generators::generate_uuid,
             generators::generate_uuids,
             generators::generate_slug,
