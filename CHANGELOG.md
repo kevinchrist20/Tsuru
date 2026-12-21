@@ -7,6 +7,20 @@ project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-11
+
+### Added
+
+- **Hash Generator** in **Cryptography & Security**: MD5, SHA-1, SHA-256 and SHA-512 for
+  text and local files, with lowercase hex or Base64 output. Files are streamed through
+  the hasher and never uploaded.
+- **HMAC Generator** for the same algorithms and inputs, with a secret key and RFC 4231
+  known-answer tests.
+- **Password Generator** with a 4–128 character length, configurable lowercase/uppercase/
+  digits/symbols, optional ambiguous-character exclusion, unbiased OS randomness and an
+  entropy-based strength meter.
+- Native file picker via `tauri-plugin-dialog` for hash and HMAC file inputs.
+
 ## [0.4.0] - 2026-12-08
 
 ### Added

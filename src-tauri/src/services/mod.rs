@@ -1,4 +1,5 @@
 pub mod conversions;
+pub mod crypto;
 pub mod encoders;
 pub mod generators;
 pub mod json;

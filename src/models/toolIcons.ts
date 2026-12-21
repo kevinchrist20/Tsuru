@@ -113,4 +113,24 @@ export const toolIcons: Record<ToolRoute, string[]> = {
     'M12 2l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V6z',
     'm9 12 2 2 4-4',
   ],
+  [ToolRoute.HashGenerator]: [
+    'M4 9h16',
+    'M4 15h16',
+    'M10 3 8 21',
+    'M16 3l-2 18',
+  ],
+  [ToolRoute.HmacGenerator]: [
+    'M21 2l-2 2',
+    'm15.5 7.5 3 3L22 7l-3-3',
+    'M11.39 11.61a5.5 5.5 0 1 1-7.78 7.78 5.5 5.5 0 0 1 7.78-7.78z',
+    'm11.39 11.61 4.11-4.11',
+  ],
+  [ToolRoute.PasswordGenerator]: [
+    'M4 4h16v16H4z',
+    'M8 8h.01',
+    'M16 8h.01',
+    'M12 12h.01',
+    'M8 16h.01',
+    'M16 16h.01',
+  ],
 }

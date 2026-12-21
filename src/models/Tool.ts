@@ -11,6 +11,9 @@ export enum ToolRoute {
   QuotedPrintable = 'quotedPrintable',
   JsonFormatter = 'jsonFormatter',
   JsonDiff = 'jsonDiff',
+  HashGenerator = 'hashGenerator',
+  HmacGenerator = 'hmacGenerator',
+  PasswordGenerator = 'passwordGenerator',
   ColorConverter = 'colorConverter',
   ImageColorPicker = 'imageColorPicker',
   YamlConverter = 'yamlConverter',
@@ -273,6 +276,45 @@ export function getTools(): Tool[] {
         <p><b>Security note</b> - This tool only <i>decodes</i>. It never verifies the signature, so a decoded payload is not proof that the token is valid.</p>
       `,
       route: ToolRoute.Jwt,
+      category: ToolCategory.Cryptography,
+    },
+    {
+      name: 'Hash Generator',
+      sub: 'Compute MD5, SHA-1, SHA-256 and SHA-512 hashes for text or local files.',
+      description: `
+        <p><b>Hash Generator</b> computes a cryptographic digest of text or a local file.</p><br/>
+
+        <p>Choose MD5, SHA-1, SHA-256 or SHA-512 and copy the result as lowercase hex or Base64. Files are streamed through the hasher locally and are never uploaded.</p><br/>
+
+        <p><b>Security note</b> - MD5 and SHA-1 are provided for compatibility and checksums; prefer SHA-256 or SHA-512 for new work.</p>
+      `,
+      route: ToolRoute.HashGenerator,
+      category: ToolCategory.Cryptography,
+    },
+    {
+      name: 'HMAC Generator',
+      sub: 'Compute keyed HMAC digests for text or local files.',
+      description: `
+        <p><b>HMAC Generator</b> computes a keyed hash for text or a local file.</p><br/>
+
+        <p>Choose MD5, SHA-1, SHA-256 or SHA-512, enter a secret key, and copy the result as lowercase hex or Base64. The key and file contents stay on your machine.</p><br/>
+
+        <p><b>Security note</b> - use SHA-256 or SHA-512 for new applications; the MD5 and SHA-1 variants exist for protocol compatibility.</p>
+      `,
+      route: ToolRoute.HmacGenerator,
+      category: ToolCategory.Cryptography,
+    },
+    {
+      name: 'Password Generator',
+      sub: 'Generate strong passwords with configurable length, character sets and a strength meter.',
+      description: `
+        <p><b>Password Generator</b> creates a random password using the operating system's random source.</p><br/>
+
+        <p>Choose a length and any combination of lowercase, uppercase, digits and symbols. The generator guarantees at least one character from every selected set, can exclude ambiguous characters like <code>O</code>, <code>0</code>, <code>I</code> and <code>l</code>, and shows an estimated entropy score.</p><br/>
+
+        <p>Passwords are generated locally and are never stored or transmitted.</p>
+      `,
+      route: ToolRoute.PasswordGenerator,
       category: ToolCategory.Cryptography,
     },
     {
