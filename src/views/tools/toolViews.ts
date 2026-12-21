@@ -6,12 +6,15 @@ import Base64View from './Base64View.vue'
 import BinaryView from './BinaryView.vue'
 import ColorConverterView from './ColorConverterView.vue'
 import CsvConverterView from './CsvConverterView.vue'
+import HashView from './HashView.vue'
 import HexView from './HexView.vue'
+import HmacView from './HmacView.vue'
 import HtmlView from './HtmlView.vue'
 import ImageColorPickerView from './ImageColorPickerView.vue'
 import JsonDiffView from './JsonDiffView.vue'
 import JsonView from './JsonView.vue'
 import JwtView from './JwtView.vue'
+import PasswordView from './PasswordView.vue'
 import PunycodeView from './PunycodeView.vue'
 import QuotedPrintableView from './QuotedPrintableView.vue'
 import SlugView from './SlugView.vue'
@@ -48,4 +51,7 @@ export const toolViews: Partial<Record<ToolRoute, Component>> = {
   [ToolRoute.Slugs]: SlugView,
   [ToolRoute.UUID]: UuidView,
   [ToolRoute.Jwt]: JwtView,
+  [ToolRoute.HashGenerator]: HashView,
+  [ToolRoute.HmacGenerator]: HmacView,
+  [ToolRoute.PasswordGenerator]: PasswordView,
 }

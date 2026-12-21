@@ -42,9 +42,9 @@ crypto-adjacent tools stay decode-only unless explicitly noted.
 ## Cryptography & Security
 
 - [x] **JWT Decoder** — decode-only, signatures are never verified
-- [ ] **Hash Generator** — MD5, SHA-1, SHA-256, SHA-512 for text and files
-- [ ] **HMAC Generator** — keyed hashes for the same algorithms
-- [ ] **Password Generator** — configurable length and character sets with strength hints
+- [x] **Hash Generator** — MD5, SHA-1, SHA-256, SHA-512 for text and files, hex or Base64
+- [x] **HMAC Generator** — keyed hashes for the same algorithms, text and files
+- [x] **Password Generator** — configurable length and character sets with strength hints
 
 ## Text
 

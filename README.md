@@ -12,12 +12,12 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 
 ## Features
 
-- **20 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
+- **23 ready-to-use tools** across Encoders & Decoders, Generators, Data & Converters, Cryptography & Security and Everyday Helpers.
 - **Easy to Use**: Every tool follows a consistent layout — live output, copy/clear and a shared visual language.
 - **Desktop Application**: Tsuru is a desktop app, providing offline access and convenience for developers.
 - **Typed IPC**: Tauri commands are exposed through auto-generated TypeScript bindings, and structured payloads are exported
   with [ts-rs](https://github.com/Aleph-Alpha/ts-rs).
-- **Tested**: 150+ Rust unit tests for the codecs, JSON tools and conversions, plus a Vitest suite for the shared UI logic.
+- **Tested**: 180+ Rust unit tests for the codecs, JSON tools, conversions and crypto tools, plus a Vitest suite for the shared UI logic.
 - **Auto-updates**: updates are signature-verified and offered through a consent dialog —
   download when you choose, then confirm to restart and upgrade.
 
@@ -60,6 +60,9 @@ Built with **Tauri 2**, **Vue 3**, **TypeScript** and **Tailwind CSS 4**.
 | Tool | Description |
 | --- | --- |
 | JWT Decoder | Decode a token's header and payload with pretty-printed JSON. Decode-only — signatures are never verified. |
+| Hash Generator | MD5, SHA-1, SHA-256 and SHA-512 for text or local files, as lowercase hex or Base64. |
+| HMAC Generator | Keyed MD5, SHA-1, SHA-256 and SHA-512 for text or local files. |
+| Password Generator | Configurable length and character sets, ambiguous-character exclusion, OS randomness and an entropy-based strength meter. |
 
 ### Everyday Helpers
 
@@ -95,12 +98,6 @@ The roadmap below covers the tools we intend to add next, inspired by
 
 - **Regex Tester** — pattern testing with match highlighting and capture groups.
 - **Common validators** — email, URL, IPv4/IPv6, credit card (Luhn) and JSON Schema checks.
-
-### Cryptography & Security
-
-- **Hash Generator** — MD5, SHA-1, SHA-256, SHA-512 for text and files.
-- **HMAC Generator** — keyed hashes for the same algorithms.
-- **Password Generator** — configurable length and character sets with strength hints.
 
 ### Everyday helpers
 
